@@ -5,6 +5,7 @@ Se disponibiliza la plataforma para que pueda ser utilizada por todos quienes qu
 
 Esperamos que la disfruten. 
 
+A continuación les dejamos un pequeño manual:
 
 ## [[Home de usuario]]
 
