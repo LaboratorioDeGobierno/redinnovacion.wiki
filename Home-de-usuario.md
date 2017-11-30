@@ -3,6 +3,8 @@
 ## Inicio - Login:
 Pantalla de bienvenida al sitio, con opciones de:
 
+![](https://innovadorespublicos.cl/uploads/File/PTTLDZUH7UFPWB5M8LGK1IDQ6FLLQT/1-home.png)
+
 
 ## Inscripción a la Red:
 Si aun no te has registrado tienes que ir a la sección de quieres ser parte de la red. Llegarás a un formulario que tiene algunas preguntas básicas para que podamos saber un poco mas de tus intereses.
