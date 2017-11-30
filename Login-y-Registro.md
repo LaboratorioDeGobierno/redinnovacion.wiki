@@ -1,5 +1,3 @@
-# Home - Vista de Usuario usuario
-
 ## Inicio - Login:
 Pantalla de bienvenida al sitio, con opciones de:
 
