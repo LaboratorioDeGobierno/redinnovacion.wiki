@@ -8,7 +8,7 @@ Esperamos que la disfruten.
 
 A continuación les dejamos un pequeño manual:
 
-# Home - Vista de Usuario usuario
+# Vista de usuario
 
 ## Sección: [[Login-y-Registro]]
 
