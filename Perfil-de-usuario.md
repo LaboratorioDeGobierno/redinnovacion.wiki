@@ -40,9 +40,4 @@ Si haces clic en una persona podrás ver su perfil con datos de contacto y envia
 
 ##  Sección: [[Actividades]]
 Acá encontrarás el calendario de actividades. Podrás filtrar según el tipo de actividad a realizar, además de agregar tus propios eventos.
-Al seleccionar un evento en el calendario, aparecerá una ventana con opiciones de “ver más” y de “inscripción” al evento.
-
-Detalle Actividad
-En la página de la actividad tendrás el detalle de la
-
-
+...
