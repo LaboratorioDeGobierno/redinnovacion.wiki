@@ -10,7 +10,7 @@ A continuación les dejamos un pequeño manual:
 
 # Home - Vista de Usuario usuario
 
-## Inicio - Login
+## Inicio - [[Home-de-usuario]]
 
 
 ## Sección: ¿Qué es la Red?
