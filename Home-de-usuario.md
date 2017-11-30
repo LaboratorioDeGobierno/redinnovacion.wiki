@@ -22,6 +22,8 @@ Recuerda es una red cerrada, para que podamos compartir en confianza temas de di
 Si ya eres parte de la red tienes que ingresar tu mail y password y llegaran el tu pagina de home.
 
 
+![](https://innovadorespublicos.cl/uploads/File/18C31QMJ2SSRVO66PGS6MQ4DZ8EVNV/19-login.png)
+
 ## Recordar contraseña:
 Si se te olvido tu password tienes que hacer click y “He olvidado mi password” y recibiras un correo con un link que te llevará directamente al sitio para que cambies la contraseña.
 
