@@ -13,11 +13,8 @@ A continuación les dejamos un pequeño manual:
 ## Inicio - [[Home-de-usuario]]
 
 
-## Sección: ¿Qué es la Red?
-Página informativa con información sobre la red.
-
-![](https://innovadorespublicos.cl/uploads/File/0Z14XJR80PC208S7BMLXJW2C2G81NK/18-que-es.png)
-
+## Sección: [[Que-es-la-Red]]
+Página informativa con información sobre la red...
 
 ## Sección: [[Integrantes]]
 En esta sección podrás buscar y encontrar a todas las personas e instituciones que pertenecen a la red. También puedes buscar por institución a las personas...
