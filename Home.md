@@ -10,16 +10,12 @@ A continuación les dejamos un pequeño manual:
 
 # Home - Vista de Usuario usuario
 
-## Sección - [[Login-y-Registro]]
+## Sección: [[Login-y-Registro]]
 
+## Sección: [[]]
 
 ## Sección: [[Que-es-la-Red]]
-Página informativa con información sobre la red...
 
 ## Sección: [[Integrantes]]
-En esta sección podrás buscar y encontrar a todas las personas e instituciones que pertenecen a la red. También puedes buscar por institución a las personas...
 
 ##  Sección: [[Actividades]]
-Acá encontrarás el calendario de actividades. Podrás filtrar según el tipo de actividad a realizar, además de agregar tus propios eventos.
-...
-
