@@ -1,9 +1,6 @@
 ## Inicio - Login:
 Pantalla de bienvenida al sitio, con opciones de:
 
-![](https://innovadorespublicos.cl/uploads/File/PTTLDZUH7UFPWB5M8LGK1IDQ6FLLQT/1-home.png)
-
-
 ## Inscripción a la Red:
 Si aun no te has registrado tienes que ir a la sección de quieres ser parte de la red. Llegarás a un formulario que tiene algunas preguntas básicas para que podamos saber un poco mas de tus intereses.
 
@@ -19,8 +16,7 @@ Recuerda es una red cerrada, para que podamos compartir en confianza temas de di
 ## Login:
 Si ya eres parte de la red tienes que ingresar tu mail y password y llegaran el tu pagina de home.
 
-
-![](https://innovadorespublicos.cl/uploads/File/18C31QMJ2SSRVO66PGS6MQ4DZ8EVNV/19-login.png)
+![](https://innovadorespublicos.cl/uploads/File/PTTLDZUH7UFPWB5M8LGK1IDQ6FLLQT/1-home.png)
 
 ## Recordar contraseña:
 Si se te olvido tu password tienes que hacer click y “He olvidado mi password” y recibiras un correo con un link que te llevará directamente al sitio para que cambies la contraseña.
