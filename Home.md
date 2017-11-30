@@ -12,7 +12,7 @@ A continuación les dejamos un pequeño manual:
 
 ## Sección: [[Login-y-Registro]]
 
-## Sección: [[]]
+## Sección: [[Home-de-usuario]]
 
 ## Sección: [[Que-es-la-Red]]
 
