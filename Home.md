@@ -22,4 +22,4 @@ A continuación les dejamos un pequeño manual:
 
 ## Sección: [[Mensajería-y-Notificaciones]]
 
-##Sección: [[Perfil]]
+## Sección: [[Perfil]]
