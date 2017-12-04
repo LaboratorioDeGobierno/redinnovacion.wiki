@@ -18,4 +18,6 @@ A continuación les dejamos un pequeño manual:
 
 ## Sección: [[Integrantes]]
 
-##  Sección: [[Actividades]]
+## Sección: [[Actividades]]
+
+## Sección: [[Mensajería-y-Notificaciones]]
