@@ -21,3 +21,5 @@ A continuación les dejamos un pequeño manual:
 ## Sección: [[Actividades]]
 
 ## Sección: [[Mensajería-y-Notificaciones]]
+
+##Sección: [[Perfil]]
