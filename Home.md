@@ -20,6 +20,10 @@ A continuación les dejamos un pequeño manual:
 
 ## Sección: [[Actividades]]
 
+## Sección: [[Recursos]]
+
+## Sección: [[Casos]]
+
 ## Sección: [[Mensajería-y-Notificaciones]]
 
 ## Sección: [[Perfil]]
